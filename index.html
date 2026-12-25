@@ -1,0 +1,116 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MLBB Build Academy</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="logo">⚔ MLBB ACADEMY</div>
+  <nav>
+    <a href="#home">Главная</a>
+    <a href="#heroes">Герои</a>
+    <a href="#builds">Билды</a>
+    <a href="#academy">Обучение</a>
+  </nav>
+</header>
+
+<section class="hero" id="home">
+  <div class="hero-content">
+    <p class="gold">ТВОЯ ИГРОВАЯ АКАДЕМИЯ</p>
+    <h1>НАУЧИСЬ СОБИРАТЬ ПРАВИЛЬНЫЕ БИЛДЫ</h1>
+    <p>Пойми предметы, изучи героев и научись побеждать.</p>
+    <a class="button" href="#academy">Начать обучение</a>
+  </div>
+</section>
+
+<section id="heroes">
+  <h2>ГЕРОИ ДЛЯ ОБУЧЕНИЯ</h2>
+
+  <div class="cards">
+    <article class="card">
+      <div class="portrait">⚔</div>
+      <h3>Fanny</h3>
+      <p>Assassin • Высокая сложность</p>
+      <button onclick="openHero()">Изучить героя</button>
+    </article>
+
+    <article class="card locked">
+      <div class="portrait">🔒</div>
+      <h3>Другие герои</h3>
+      <p>Скоро появятся в академии</p>
+    </article>
+  </div>
+</section>
+
+<section id="builds">
+  <h2>ОБУЧЕНИЕ БИЛДАМ</h2>
+
+  <div class="cards">
+    <article class="card">
+      <h3>⚔ Урон</h3>
+      <p>Физическая атака и пробивание защиты.</p>
+    </article>
+
+    <article class="card">
+      <h3>🛡 Защита</h3>
+      <p>Защитные предметы и выживаемость.</p>
+    </article>
+
+    <article class="card">
+      <h3>⚡ Эмблемы</h3>
+      <p>Настройка талантов под героя.</p>
+    </article>
+  </div>
+</section>
+
+<section id="academy">
+  <h2>АКАДЕМИЯ НОВИЧКА</h2>
+
+  <div class="lesson">
+    <h3>Урок 1. Что такое билд?</h3>
+    <p>Билд — это комбинация предметов,
+    которые усиливают характеристики героя.</p>
+  </div>
+
+  <div class="lesson">
+    <h3>Урок 2. Как выбирать предметы?</h3>
+    <p>Учитывай роль героя и состав
+    вражеской команды.</p>
+  </div>
+
+  <div class="lesson">
+    <h3>Урок 3. Как адаптировать сборку?</h3>
+    <p>Меняй предметы в зависимости
+    от ситуации в матче.</p>
+  </div>
+
+  <div class="lesson">
+    <h3>Урок 4. Проверка знаний</h3>
+    <p>Зачем менять билд против разных врагов?</p>
+
+    <select id="answer">
+      <option value="">Выбери ответ</option>
+      <option value="wrong">Чтобы всегда покупать одно и то же</option>
+      <option value="correct">Чтобы адаптироваться к противникам</option>
+      <option value="wrong2">Чтобы покупать самые дорогие предметы</option>
+    </select>
+
+    <button onclick="checkAnswer()">Проверить</button>
+    <p id="result"></p>
+  </div>
+</section>
+
+<footer>
+  <p>MLBB BUILD ACADEMY</p>
+  <p>Фанатский образовательный проект.
+  Не связан с Moonton.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
